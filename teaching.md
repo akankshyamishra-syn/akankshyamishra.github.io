@@ -1,9 +1,4 @@
 
----
-layout: default
-title: Teaching
----
-
 <div class="page-kicker">Teaching · Instruction &amp; Academic Support</div>
 
 # Teaching
