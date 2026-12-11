@@ -35,6 +35,7 @@
         padding: 2rem 1.5rem;
         color: rgba(255, 255, 255, 0.85);
         background-color: #268bd2;
+        overflow-y: auto;
       }
 
       .sidebar a {
@@ -45,6 +46,16 @@
       .sidebar a:hover,
       .sidebar a:focus {
         text-decoration: underline;
+      }
+
+      .profile-photo {
+        display: block;
+        width: 112px;
+        height: 112px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid rgba(255, 255, 255, 0.85);
+        margin-bottom: 1rem;
       }
 
       .sidebar-about h1 {
@@ -84,10 +95,7 @@
       }
 
       .sidebar-footer {
-        position: absolute;
-        bottom: 1.5rem;
-        left: 1.5rem;
-        right: 1.5rem;
+        margin-top: 2rem;
         font-size: 0.8rem;
         color: rgba(255, 255, 255, 0.7);
       }
@@ -197,7 +205,6 @@
         }
 
         .sidebar-footer {
-          position: static;
           margin-top: 1.5rem;
         }
 
@@ -212,6 +219,7 @@
   <body>
     <div class="sidebar">
       <div class="sidebar-about">
+        <img src="/akankshyamishra.github.io/akankshya.jpg" alt="Photo of Akankshya Mishra" class="profile-photo">
         <h1><a href="/akankshyamishra.github.io/akankshyamishra.github.io/">Akankshya Mishra</a></h1>
         <p class="ipa-transcription">/ɑːˈkɑːŋk.ʃjɑː ˈmɪʃ.rɑː/</p>
         <p class="lead">
