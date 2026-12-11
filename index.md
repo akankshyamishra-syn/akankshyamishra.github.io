@@ -13,7 +13,7 @@ title: About
     <h1>Akankshya Mishra</h1>
     <div class="editorial-ipa">{{ site.ipa }}</div>
     <p class="editorial-role">
-      Doctoral Researcher in Linguistics · Theoretical Syntax<br>
+      Doctoral Student in Linguistics · Theoretical Syntax<br>
       Department of Humanities and Social Sciences, IIT Delhi
     </p>
   </div>
@@ -39,7 +39,7 @@ Outside my formal syntactic work, I am drawn to literature, cognitive science an
     <div class="meta-label">Contact &amp; Profiles</div>
     <p>
       Academic: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><br>
-      Personal: <a href="mailto:amishra1132000@gmail.com">amishra1132000@gmail.com</a><br>
+      Personal: <a href="mailto:amishra1132000[at]gmail.com">amishra1132000@gmail.com</a><br>
       Department of Humanities and Social Sciences<br>
       IIT Delhi, Hauz Khas, New Delhi 110016<br>
       GitHub: <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">github.com/{{ site.author.github }}</a>
