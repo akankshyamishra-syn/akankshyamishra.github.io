@@ -4,7 +4,7 @@ title: Home
 ---
 
 <div class="bio-intro">
-  <img src="/akankshyamishra.github.io/akankshyamishra.github.io/assets/images/akankshya.jpg" alt="Photo of Akankshya Mishra" class="bio-photo">
+  <img src="/akankshyamishra.github.io/assets/images/akankshya.jpg" alt="Photo of Akankshya Mishra" class="bio-photo">
   <div class="bio-heading">
     <h1>Akankshya Mishra</h1>
     <span class="ipa-inline">/ɑːˈkɑːŋk.ʃjɑː ˈmɪʃ.rɑː/</span>
