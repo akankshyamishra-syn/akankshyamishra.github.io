@@ -1,7 +1,7 @@
 title: "Akankshya Mishra"
 ipa: "/ɑːˈkɑːŋk.ʃjɑː ˈmɪʃ.rɑː/"
-tagline: "Doctoral Candidate in Linguistics"
-description: "Minimalist Syntax · Language Contact · Asymmetric Bilingualism · Telangana Odia"
+tagline: "Theoretical Linguistics · Syntax · Biolinguistics"
+description: "Minimalist Syntax · Biolinguistics · Nominal Architecture · Asymmetric Bilingualism"
 url: "https://akankshyamishra-syn.github.io"
 baseurl: "/akankshyamishra.github.io"
 
@@ -12,7 +12,23 @@ author:
   department: "Department of Humanities and Social Sciences"
   github: "akankshyamishra-syn"
 
-hyde_theme: "theme-base-0d"
+navigation:
+  - title: "About"
+    url: "/"
+  - title: "Research"
+    url: "/research/"
+  - title: "Languages"
+    url: "/languages/"
+  - title: "Works"
+    url: "/works/"
+  - title: "Teaching"
+    url: "/teaching/"
+  - title: "Notes"
+    url: "/notes/"
+  - title: "Beyond Linguistics"
+    url: "/beyond/"
+  - title: "CV"
+    url: "/cv/"
 
 markdown: kramdown
 permalink: pretty
