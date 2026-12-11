@@ -3,37 +3,6 @@ layout: default
 title: Home
 ---
 
-<style>
-  .bio-intro {
-    display: flex;
-    align-items: flex-start;
-    gap: 1.5rem;
-    margin-bottom: 1.5rem;
-  }
-
-  .bio-photo {
-    width: 128px;
-    height: 128px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 2px solid #268bd2;
-    flex-shrink: 0;
-  }
-
-  .bio-heading h1 {
-    margin: 0 0 0.25rem 0;
-    font-size: 2.25rem;
-  }
-
-  @media (max-width: 600px) {
-    .bio-intro {
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-    }
-  }
-</style>
-
 <div class="bio-intro">
   <img src="/akankshyamishra.github.io/akankshyamishra.github.io/assets/images/akankshya.jpg" alt="Photo of Akankshya Mishra" class="bio-photo">
   <div class="bio-heading">
