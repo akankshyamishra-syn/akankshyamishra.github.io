@@ -7,7 +7,7 @@ title: Teaching
 
 ### Teaching Assistantships — IIT Delhi
 
-* **Language Computations & Mental Architecture (800-Level Course · 2 Offerings, including HSL 5065)**  
+* **Language Computations & Mental Architecture**  
   *Teaching Assistant* · Department of Humanities and Social Sciences, IIT Delhi  
   Assisted across two offerings of Language Computations & Mental Architecture, leading tutorials, preparing practice exercises and assessments, and supporting coursework on formal computations and the architecture of the mind.
 
