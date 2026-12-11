@@ -6,7 +6,7 @@ title: Curriculum Vitae
 # Curriculum Vitae
 
 <p>
-  <a class="pdf-badge" href="/akankshyamishra.github.io/akankshyamishra.github.io/assets/pdfs/akankshya-mishra-cv.pdf" target="_blank">Download Full CV (PDF)</a>
+  <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/akankshya-mishra-cv.pdf" target="_blank">Download Full CV (PDF)</a>
 </p>
 
 ### Education
