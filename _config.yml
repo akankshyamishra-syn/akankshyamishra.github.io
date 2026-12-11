@@ -17,18 +17,18 @@ navigation:
     url: "/"
   - title: "Research"
     url: "/research/"
-  - title: "Languages"
-    url: "/languages/"
   - title: "Works"
     url: "/works/"
+  - title: "CV"
+    url: "/cv/"
+  - title: "Languages"
+    url: "/languages/"
   - title: "Teaching"
     url: "/teaching/"
   - title: "Notes"
     url: "/notes/"
   - title: "Beyond Linguistics"
     url: "/beyond/"
-  - title: "CV"
-    url: "/cv/"
 
 markdown: kramdown
 permalink: pretty
