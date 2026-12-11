@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akankshya Mishra · Doctoral Candidate in Linguistics</title>
+
+    <!-- Charis SIL for crisp IPA and linguistic examples -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Base styling for layout, colors, IPA, and PDF buttons -->
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        color: #313131;
+        background-color: #ffffff;
+      }
+
+      /* Left Sidebar (Hyde style) */
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 18rem;
+        padding: 2rem 1.5rem;
+        color: rgba(255, 255, 255, 0.85);
+        background-color: #268bd2;
+      }
+
+      .sidebar a {
+        color: #ffffff;
+        text-decoration: none;
+      }
+
+      .sidebar a:hover,
+      .sidebar a:focus {
+        text-decoration: underline;
+      }
+
+      .sidebar-about h1 {
+        margin: 0 0 0.4rem 0;
+        font-family: 'Charis SIL', Georgia, serif;
+        font-size: 1.85rem;
+        line-height: 1.15;
+        color: #ffffff;
+      }
+
+      .ipa-transcription {
+        margin: 0 0 1rem 0;
+        font-family: 'Charis SIL', Georgia, serif;
+        font-size: 1.05rem;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      .lead {
+        margin: 0 0 1.75rem 0;
+        font-size: 0.98rem;
+        line-height: 1.45;
+        color: rgba(255, 255, 255, 0.88);
+      }
+
+      .sidebar-nav {
+        margin-bottom: 2rem;
+      }
+
+      .sidebar-nav-item {
+        display: block;
+        padding: 0.35rem 0;
+        font-size: 1.02rem;
+      }
+
+      .sidebar-nav-item:hover {
+        text-decoration: underline;
+      }
+
+      .sidebar-footer {
+        position: absolute;
+        bottom: 1.5rem;
+        left: 1.5rem;
+        right: 1.5rem;
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      /* Main Content Area */
+      .content {
+        margin-left: 18rem;
+        max-width: 46rem;
+        padding: 3rem 2.5rem;
+      }
+
+      h1, h2, h3 {
+        font-family: 'Charis SIL', Georgia, serif;
+        color: #202020;
+        line-height: 1.25;
+      }
+
+      .hero-header h1 {
+        margin: 0 0 0.25rem 0;
+        font-size: 2.25rem;
+      }
+
+      .ipa-inline {
+        display: block;
+        margin-bottom: 1.5rem;
+        font-family: 'Charis SIL', Georgia, serif;
+        font-size: 1.2rem;
+        color: #555555;
+      }
+
+      a {
+        color: #268bd2;
+      }
+
+      hr {
+        border: 0;
+        border-top: 1px solid #e5e5e5;
+        margin: 2rem 0;
+      }
+
+      /* Works & PDF Badges */
+      .work-item {
+        border-bottom: 1px solid #eaeaea;
+        padding: 1.25rem 0;
+      }
+
+      .work-item:last-child {
+        border-bottom: none;
+      }
+
+      .work-header {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #6a737d;
+        margin-bottom: 0.3rem;
+      }
+
+      .work-year {
+        font-weight: 600;
+        color: #268bd2;
+        margin-right: 0.6rem;
+      }
+
+      .work-title {
+        margin: 0.2rem 0;
+        font-size: 1.15rem;
+      }
+
+      .work-venue {
+        margin: 0.2rem 0 0.6rem 0;
+        font-size: 0.95rem;
+        color: #444444;
+      }
+
+      .work-abstract {
+        font-size: 0.92rem;
+        color: #505050;
+        margin-bottom: 0.85rem;
+      }
+
+      .pdf-badge {
+        display: inline-block;
+        padding: 0.28rem 0.7rem;
+        margin-right: 0.5rem;
+        margin-bottom: 0.4rem;
+        font-size: 0.82rem;
+        font-weight: 500;
+        color: #268bd2;
+        border: 1px solid #268bd2;
+        border-radius: 4px;
+        text-decoration: none;
+      }
+
+      .pdf-badge:hover {
+        background-color: #268bd2;
+        color: #ffffff;
+        text-decoration: none;
+      }
+
+      /* Mobile / Narrow Screens */
+      @media (max-width: 768px) {
+        .sidebar {
+          position: static;
+          width: 100%;
+          padding: 1.5rem 1.25rem;
+        }
+
+        .sidebar-footer {
+          position: static;
+          margin-top: 1.5rem;
+        }
+
+        .content {
+          margin-left: 0;
+          padding: 1.75rem 1.25rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="sidebar">
+      <div class="sidebar-about">
+        <h1><a href="{{ '/' | relative_url }}">Akankshya Mishra</a></h1>
+        <p class="ipa-transcription">/ɑːˈkɑːŋk.ʃjɑː ˈmɪʃ.rɑː/</p>
+        <p class="lead">
+          Doctoral Candidate in Linguistics<br>
+          IIT Delhi
+        </p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a class="sidebar-nav-item" href="{{ '/' | relative_url }}">About &amp; Contact</a>
+        <a class="sidebar-nav-item" href="{{ '/research/' | relative_url }}">Research Interests</a>
+        <a class="sidebar-nav-item" href="{{ '/works/' | relative_url }}">Works &amp; Abstracts</a>
+        <a class="sidebar-nav-item" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+        <a class="sidebar-nav-item" href="{{ '/cv/' | relative_url }}">Curriculum Vitae</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p>&copy; 2026 Akankshya Mishra</p>
+      </div>
+    </div>
+
+    <div class="content">
+      {{ content }}
+    </div>
+  </body>
+</html>
