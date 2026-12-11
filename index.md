@@ -3,7 +3,7 @@ layout: default
 title: About
 ---
 
-<div class="page-kicker">About · Faculty of Language &amp; Mind</div>
+<div class="page-kicker">About · Doctoral Student in Linguistics</div>
 
 <div class="editorial-header">
   <div class="editorial-plate">
