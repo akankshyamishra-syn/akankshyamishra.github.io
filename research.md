@@ -1,22 +1,36 @@
 ---
 layout: default
-title: Research Interests
+title: Research
 ---
 
-# Research Interests
+<div class="page-kicker">Inquiry · Theoretical &amp; Empirical Orientation</div>
 
-My research lies at the intersection of **Minimalist syntactic theory**, **language acquisition**, **asymmetric bilingualism**, and **experimental morphosyntax**, with an empirical focus on Indo-Aryan and Dravidian languages.
+# Research
 
-### Core Theoretical & Empirical Areas
+My research examines how the human language faculty constructs and interprets grammatical representations when formal computational principles interact with linguistic experience. Working within the Minimalist Program and biolinguistics, I treat nominal syntax and asymmetric bilingualism as empirical testing grounds for broader questions about derivational economy, featural organization, and the cognitive foundations of human language.
 
-* **Minimalist Architecture, Merge & Labeling:** Conceptual and formal questions of derivational economy—specifically **Merge over Move** (External Merge vs. Internal Merge), **Problems of Projection** and Minimal Search labeling algorithms, **Nominal Strength**, and the interaction between Universal Grammar (UG) and third-factor principles of computational parsimony.
-* **Language Acquisition & Asymmetric Bilingualism:** How reduced or restructured Primary Linguistic Data (PLD), age of exposure, and societal language dominance shape grammatical development in bilingual and heritage speakers—contrasting accounts of **morphological attrition**, **feature-exponent reassembly**, and **UG-constrained structural innovation**.
-* **Syntax–Semantics & Syntax–Discourse Interfaces:** Investigating interface vulnerability and resilience across internal (syntax–semantics) and external (syntax–discourse/pragmatics) modules, including **definiteness, specificity, referential anchoring, and enclitic reference**.
-* **Cartography of the Extended Nominal Projection (Split-DP):** Fine-grained structural modeling of the nominal spine (`dP > DP1 > FocP > TopP > DP2 > Poss2P > NumP > ClP/DivP > PossP > GenP > NP`), numeral and plural classifiers, animacy-sensitive pluralization, adjectival modification, and possessive morphosyntax.
-* **Diachronic Syntax & Grammaticalization Cycles:** Structural reanalysis, demonstrative-to-determiner pathways, and grammaticalization as recycling in language contact settings.
-* **Argument Structure, Psych Predicates & Agreement:** The syntax of complex predicates (`Noun/Adjective + Light Verb`), Experiencer–Theme configurations, and $\phi$-feature agreement under language contact.
-* **Experimental Syntax & Field Methodology:** Designing Picture Elicitation Tasks (PET), Forced-Choice Tasks (FCT), Acceptability Judgment Rating Tasks (AJRT), and truth-value judgment protocols paired with quantitative bilingual exposure profiling (LEAP-Q).
+## A. Minimalism and Biolinguistics
 
-### Languages Investigated
-* **Primary Focus:** Odia (Baseline/Homeland Odia & Telangana Odia), Telugu (Telangana Telugu), Durua (Central Dravidian / Parji)
-* **Comparative Scope:** Heritage Mandarin, Heritage Norwegian, German, Bangla, Assamese
+At the core of my work is the architecture of the computational system ($C_{\text{HL}}$) and its place within human cognition. I am interested in how elementary structure-building operations—specifically Merge, Minimal Search, and labeling algorithms—interact with third-factor principles of computational efficiency to constrain syntactic derivations. In nominal domains, this includes examining derivational economy such as Merge over Move (External Merge versus Internal Merge), nominal strength, and the interface conditions that link syntactic structure to Conceptual-Intentional (CI) interpretation and Sensory-Motor (SM) realization.
+
+Framing syntax within biolinguistics also places human linguistic computation alongside broader questions about biological organization, comparative cognition, and the boundary between the faculty of language in the narrow and broad senses (FLN/FLB).
+
+## B. Nominal Architecture and Definiteness
+
+My primary empirical focus is the fine-grained internal structure of the extended nominal projection (the split-DP). Rather than treating definiteness and number as monolithic labels, I investigate how functional projections across the nominal spine (`dP > DP1 > FocP > TopP > DP2 > Poss2P > NumP > ClP/DivP > PossP > GenP > NP`) divide labor across reference, discourse anchoring, individuation, and possession.
+
+Within classifier-bearing and numeral-classifier systems, I study how demonstratives, classifiers, and enclitics combine to yield definite or specific readings, how incipient article-like functions emerge, and how deictic or classificatory exponents undergo semantic bleaching and upward featural reanalysis. A central concern is the mapping between abstract syntactic features and overt morphological exponence when single exponents or multi-morpheme constructions shift their structural position.
+
+## C. Bilingualism and Language Contact
+
+Sustained language contact and asymmetric bilingualism provide a natural window into how Primary Linguistic Data (PLD) shapes grammatical representation without violating Universal Grammar. In my dissertation on Telangana Odia in contact with Telangana Telugu (compared against Baseline Odia), I investigate how altered input conditions, age of exposure, and societal language dominance affect the distribution of nominal features.
+
+Rather than viewing heritage or contact grammars merely through the lens of loss, my work contrasts morphological attrition and feature–exponent reassembly with constrained structural innovation—cases where speakers recruit existing lexical and functional material into more economical or transparent structural configurations under contact pressure.
+
+## D. Experimental Syntax and Linguistic Methodology
+
+Formal syntactic hypotheses require empirical methods capable of distinguishing grammatical competence, interface sensitivity, and frequency effects. I combine structured fieldwork with experimental tasks designed to probe specific structural contrasts across speaker groups:
+
+* **Production & Elicitation:** Picture Elicitation Tasks (PET) and context-driven production protocols designed to track how speakers encode singular and plural definiteness, specificity, and classifier combinations in controlled discourse contexts.
+* **Comprehension & Judgment Tasks:** Forced-Choice Tasks (FCT), Acceptability Judgment Rating Tasks (AJRT), and truth-value protocols (such as Goldilocks-style scalar/referential tasks) to test subtle semantic and structural distinctions.
+* **Quantitative Variation & Exposure Modeling:** Pairing experimental and corpus token distributions with quantitative bilingual exposure profiles (such as LEAP-Q) to trace how individual linguistic experience relates to patterns of grammatical variation.
