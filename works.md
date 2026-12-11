@@ -1,101 +1,62 @@
 ---
 layout: default
-title: Works & Abstracts
+title: Works
 ---
 
-# Works & Abstracts
+<div class="page-kicker">Scholarly Record · Publications, Presentations &amp; Works</div>
 
-Below is a selection of my conference presentations, forthcoming proceedings, and manuscripts in preparation. Click any **PDF** button to open or download the abstract, poster, or handout.
+# Works
 
-<div class="works-list">
+Selected presentations, proceedings contributions, manuscripts, and thesis work, ordered in reverse chronological sequence.
 
-  <div class="work-item">
-    <div class="work-header">
-      <span class="work-year">2027</span>
-      <span class="work-type">Conference Poster · Accepted</span>
-    </div>
-    <h3 class="work-title">The Definite Enclitic <em>=ka</em> in Heritage Telangana Odia: Reference and Number</h3>
-    <p class="work-venue"><em>35th Conference of the Student Organization of Linguistics in Europe (ConSOLE35)</em>, University of the Basque Country (UPV/EHU), Vitoria-Gasteiz, Spain</p>
-    <p class="work-abstract">Examines the distribution, referential properties, and number interactions of the definite enclitic <em>=ka</em> in Heritage Telangana Odia under contact with Telangana Telugu.</p>
-    <div class="work-links">
-      <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/console35-2027-abstract.pdf" target="_blank">Abstract (PDF)</a>
-    </div>
-  </div>
+<div class="work-entry">
+  <div class="work-meta-line">2027 · Accepted</div>
+  <h3 class="work-entry-title">The Definite Enclitic <em>=ka</em> in Heritage Telangana Odia: Reference and Number</h3>
+  <p class="work-entry-venue">35th Conference of the Student Organization of Linguistics in Europe (ConSOLE35), University of the Basque Country (UPV/EHU)</p>
+  <p>Examines the referential properties and number interactions of the enclitic <em>=ka</em> in Heritage Telangana Odia under contact with Telangana Telugu.</p>
+</div>
 
-  <div class="work-item">
-    <div class="work-header">
-      <span class="work-year">2026</span>
-      <span class="work-type">Workshop Poster · Accepted</span>
-    </div>
-    <h3 class="work-title">Merge Over Move: Innovating Definiteness in Heritage Odia Singular DPs</h3>
-    <p class="work-venue"><em>Heritage Language Syntax 7 (HLS 7)</em>, King's College London, United Kingdom</p>
-    <p class="work-abstract">Analyzes how contact grammars favor External Merge (compositional demonstrative-classifier reinforcement) over long-distance head movement in singular definite DPs in Telangana Odia.</p>
-    <div class="work-links">
-      <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/hls7-2026-abstract.pdf" target="_blank">Abstract (PDF)</a>
-      <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/hls7-2026-poster.pdf" target="_blank">Poster (PDF)</a>
-    </div>
-  </div>
+<div class="work-entry">
+  <div class="work-meta-line">2026 · Accepted</div>
+  <h3 class="work-entry-title">Merge Over Move: Innovating Definiteness in Heritage Odia Singular DPs</h3>
+  <p class="work-entry-venue">Heritage Language Syntax 7 (HLS 7), King's College London</p>
+  <p>Investigates how singular definite nominal expressions in Telangana Odia draw on External Merge and demonstrative-classifier configurations under language contact.</p>
+</div>
 
-  <div class="work-item">
-    <div class="work-header">
-      <span class="work-year">2026</span>
-      <span class="work-type">Conference Presentation &amp; Proceedings</span>
-    </div>
-    <h3 class="work-title">The Internal Structure of Plural Expressions: Reconsidering NumP in Odia</h3>
-    <p class="work-venue"><em>Formal Approaches to South Asian Languages 16 (FASAL-16)</em> · Proceedings under editorial review</p>
-    <p class="work-abstract">Investigates the fine-grained functional architecture of plural marking (<em>-maane</em> vs. <em>-gurika</em>) and animacy-sensitive NumP projections in Odia.</p>
-    <div class="work-links">
-      <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/fasal16-2026-abstract.pdf" target="_blank">Abstract (PDF)</a>
-      <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/fasal16-2026-poster.pdf" target="_blank">Poster (PDF)</a>
-    </div>
-  </div>
+<div class="work-entry">
+  <div class="work-meta-line">2026 · Presented · Proceedings Manuscript Submitted</div>
+  <h3 class="work-entry-title">The Internal Structure of Plural Expressions: Reconsidering NumP in Odia</h3>
+  <p class="work-entry-venue">Formal Approaches to South Asian Languages 16 (FASAL-16)</p>
+  <p>Investigates the internal structure of plural expressions in Odia, examining the distribution of plural morphology, animacy-sensitive number marking and the structural representation of plurality.</p>
+  <p class="work-entry-venue">Revised proceedings manuscript submitted; receipt acknowledged by the editorial team.</p>
+</div>
 
-  <div class="work-item">
-    <div class="work-header">
-      <span class="work-year">2026</span>
-      <span class="work-type">VACEL Proceedings &amp; Invited Special Issue</span>
-    </div>
-    <h3 class="work-title">Upward Featural Reanalysis in Telangana Odia: Definiteness under Asymmetric Bilingualism</h3>
-    <p class="work-venue"><em>Variation and Change in Endangered Languages (VACEL)</em>, University of Hamburg · Proceedings contribution &amp; invited manuscript for <em>International Journal of Bilingualism</em></p>
-    <p class="work-abstract">Investigates contact-induced changes in the expression of definiteness across singular and plural nominal domains in Telangana Odia under asymmetric bilingualism with Telangana Telugu, proposing upward featural reanalysis of [+Def] and incipient demonstrative grammaticalization (earlier presentation submission: <em>Structural Complexity in Heritage Odia Adjectives: Impact of Age of Exposure to Telugu</em>).</p>
-    <div class="work-links">
-      <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/vacel-2026-abstract.pdf" target="_blank">Abstract (PDF)</a>
-    </div>
-  </div>
+<div class="work-entry">
+  <div class="work-meta-line">2026 · Invited Manuscript · Receipt Acknowledged</div>
+  <h3 class="work-entry-title">Upward Featural Reanalysis in Telangana Odia: Definiteness under Asymmetric Bilingualism</h3>
+  <p class="work-entry-venue">Proposed special issue of <em>International Journal of Bilingualism</em>: <em>Bilingual Practices in Language Endangerment: Grammatical Outcomes</em></p>
+  <p>Examines the redistribution of definiteness across singular and plural nominal expressions in Telangana Odia under asymmetric contact with Telangana Telugu. Explores how the mapping between grammatical features and their morphological exponents is reorganised within the nominal architecture.</p>
+  <p class="work-entry-venue">Invited manuscript submitted for consideration; receipt acknowledged by the organisers.</p>
+</div>
 
-  <div class="work-item">
-    <div class="work-header">
-      <span class="work-year">2026</span>
-      <span class="work-type">Conference Presentation</span>
-    </div>
-    <h3 class="work-title">Western Conference on Linguistics (WECOL 2026)</h3>
-    <p class="work-venue"><em>WECOL 2026</em> · Proceedings manuscript invited</p>
-    <div class="work-links">
-      <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/wecol-2026-abstract.pdf" target="_blank">Abstract (PDF)</a>
-    </div>
-  </div>
+<div class="work-entry">
+  <div class="work-meta-line">2026 · Presented · Proceedings Submission Invited</div>
+  <h3 class="work-entry-title">Goldilocks and the Three Outcomes: Attrition, Retention and Innovation in Heritage Odia</h3>
+  <p class="work-entry-venue">Western Conference on Linguistics (WECOL 2026)</p>
+  <p>Examines three possible outcomes of heritage language contact through the distribution of grammatical features in Heritage Odia, distinguishing attrition, retention and innovation as outcomes of asymmetric bilingual experience.</p>
+  <p class="work-entry-venue">Proceedings manuscript submission invited; deadline: 31 January 2027.</p>
+</div>
 
-  <div class="work-item">
-    <div class="work-header">
-      <span class="work-year">In Prep</span>
-      <span class="work-type">Invited Book Chapter</span>
-    </div>
-    <h3 class="work-title">Nominal Definiteness in Contact: Insights from Telangana Odia</h3>
-    <p class="work-venue">Edited volume (ed. Kleanthes K. Grohmann)</p>
-    <p class="work-abstract">Situates Telangana Odia within a typology of contact-induced DP reanalysis and demonstrative-to-determiner grammaticalization cycles.</p>
-  </div>
+<div class="work-entry">
+  <div class="work-meta-line">2026 · Invited Chapter</div>
+  <h3 class="work-entry-title">Structural Innovation in Heritage Odia Adjectives under Telugu Contact: From Atomic aPs to CPs</h3>
+  <p class="work-entry-venue"><em>Non-Standard Grammars: Variety, Minority, and Heritage in Linguistic Theory and Practice</em>, edited by Kleanthes K. Grohmann</p>
+  <p>Investigates structural innovation in heritage Odia adjective phrases under Telugu contact, focusing on changes in adjectival phrase architecture and the expansion from atomic adjectival projections to more articulated structures.</p>
+</div>
 
-  <div class="work-item">
-    <div class="work-header">
-      <span class="work-year">2024</span>
-      <span class="work-type">Master's Thesis</span>
-    </div>
-    <h3 class="work-title">A Descriptive Study of Some Psychological Predicates of Durua and Odia</h3>
-    <p class="work-venue">Integrated M.A. in Language Sciences, University of Hyderabad</p>
-    <p class="work-abstract">Investigates complex psychological predicates (<em>Noun/Adjective + Light Verb</em>), Experiencer–Theme argument structure, and verbal agreement in Durua–Odia asymmetric bilinguals in Koraput.</p>
-    <div class="work-links">
-      <a class="pdf-badge" href="/akankshyamishra.github.io/assets/pdfs/ma-thesis-abstract.pdf" target="_blank">Abstract (PDF)</a>
-    </div>
-  </div>
-
+<div class="work-entry">
+  <div class="work-meta-line">2024 · Master's Thesis</div>
+  <h3 class="work-entry-title">A Descriptive Study of Some Psychological Predicates of Durua and Odia</h3>
+  <p class="work-entry-venue">Integrated M.A. in Language Sciences, University of Hyderabad</p>
+  <p>Investigates psychological predicates, argument structure, and agreement patterns in Durua and Odia bilingual speakers.</p>
 </div>
