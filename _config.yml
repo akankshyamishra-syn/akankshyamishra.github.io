@@ -2,17 +2,15 @@ title: "Akankshya Mishra"
 ipa: "/ɑːˈkɑːŋk.ʃjɑː ˈmɪʃ.rɑː/"
 tagline: "Doctoral Candidate in Linguistics"
 description: "Theoretical Syntax · Contact Linguistics · Telangana Odia"
-url: "https://akankshyamishra.github.io"
-baseurl: ""
+url: "https://akankshyamishra-syn.github.io"
+baseurl: "/akankshyamishra.github.io"
 
 author:
   name: "Akankshya Mishra"
   email: "Akankshya.Mishra@hss.iitd.ac.in"
   institution: "Indian Institute of Technology Delhi"
   department: "Department of Humanities and Social Sciences"
-  orcid: "0000-0000-0000-0000"
-  github: "akankshyamishra"
-  scholar: ""
+  github: "akankshyamishra-syn"
 
 hyde_theme: "theme-base-0d"
 
