@@ -3,265 +3,418 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akankshya Mishra · Doctoral Candidate in Linguistics</title>
+    <title>{% if page.title %}{{ page.title }} · {% endif %}Akankshya Mishra</title>
 
-    <!-- Charis SIL for crisp IPA and linguistic examples -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 
-    <!-- Base styling for layout, colors, IPA, bio photo, and PDF buttons -->
     <style>
+      :root {
+        --bg-ivory: #FAF8F3;
+        --bg-surface: #F3EFE6;
+        --ink-navy: #16263B;
+        --ink-body: #242B33;
+        --ink-muted: #5B646E;
+        --accent-olive: #556B4E;
+        --rule-hairline: #DFD9CC;
+      }
+
       * {
         box-sizing: border-box;
       }
 
-      body {
-        margin: 0;
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      html {
         font-size: 16px;
-        line-height: 1.65;
-        color: #313131;
-        background-color: #ffffff;
       }
 
-      /* Left Sidebar (Hyde style) */
+      body {
+        margin: 0;
+        font-family: 'Source Sans 3', Georgia, serif;
+        font-size: 1.0625rem;
+        line-height: 1.72;
+        color: var(--ink-body);
+        background-color: var(--bg-ivory);
+        text-rendering: optimizeLegibility;
+      }
+
+      /* Left Navigation Rail */
       .sidebar {
         position: fixed;
         top: 0;
         left: 0;
         bottom: 0;
-        width: 18rem;
-        padding: 2rem 1.5rem;
-        color: rgba(255, 255, 255, 0.85);
-        background-color: #268bd2;
+        width: 17.5rem;
+        padding: 2.25rem 1.6rem;
+        background-color: var(--ink-navy);
+        color: rgba(250, 248, 243, 0.88);
+        border-right: 1px solid rgba(255, 255, 255, 0.08);
         overflow-y: auto;
       }
 
-      .sidebar a {
-        color: #ffffff;
+      .sidebar-brand {
+        padding-bottom: 1.35rem;
+        margin-bottom: 1.5rem;
+        border-bottom: 1px solid rgba(250, 248, 243, 0.16);
+      }
+
+      .sidebar-brand h1 {
+        margin: 0 0 0.3rem 0;
+        font-family: 'Newsreader', 'Charis SIL', Georgia, serif;
+        font-size: 1.72rem;
+        font-weight: 500;
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+        color: #FAF8F3;
+      }
+
+      .sidebar-brand h1 a {
+        color: inherit;
         text-decoration: none;
       }
 
-      .sidebar a:hover,
-      .sidebar a:focus {
-        text-decoration: underline;
-      }
-
-      .sidebar-about h1 {
-        margin: 0 0 0.4rem 0;
+      .sidebar-ipa {
+        margin: 0 0 0.85rem 0;
         font-family: 'Charis SIL', Georgia, serif;
-        font-size: 1.85rem;
-        line-height: 1.15;
-        color: #ffffff;
+        font-size: 1.02rem;
+        color: #C7D4C2;
       }
 
-      .ipa-transcription {
-        margin: 0 0 1rem 0;
-        font-family: 'Charis SIL', Georgia, serif;
-        font-size: 1.05rem;
-        color: rgba(255, 255, 255, 0.9);
-      }
-
-      .lead {
-        margin: 0 0 1.75rem 0;
-        font-size: 0.98rem;
+      .sidebar-descriptor {
+        margin: 0 0 0.45rem 0;
+        font-size: 0.88rem;
         line-height: 1.45;
-        color: rgba(255, 255, 255, 0.88);
+        color: rgba(250, 248, 243, 0.82);
+      }
+
+      .sidebar-affiliation {
+        margin: 0;
+        font-size: 0.82rem;
+        line-height: 1.4;
+        color: rgba(250, 248, 243, 0.65);
       }
 
       .sidebar-nav {
+        display: flex;
+        flex-direction: column;
+        gap: 0.15rem;
         margin-bottom: 2rem;
       }
 
       .sidebar-nav-item {
-        display: block;
-        padding: 0.35rem 0;
-        font-size: 1.02rem;
+        display: flex;
+        align-items: baseline;
+        gap: 0.65rem;
+        padding: 0.38rem 0;
+        font-size: 0.98rem;
+        color: rgba(250, 248, 243, 0.86);
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
       }
 
-      .sidebar-nav-item:hover {
+      .sidebar-nav-index {
+        font-family: 'Newsreader', Georgia, serif;
+        font-size: 0.8rem;
+        color: #A6B89F;
+        min-width: 1.35rem;
+      }
+
+      .sidebar-nav-item:hover,
+      .sidebar-nav-item:focus {
+        color: #FFFFFF;
+        border-bottom-color: rgba(199, 212, 194, 0.45);
+      }
+
+      .sidebar-nav-item.is-active {
+        color: #FFFFFF;
+        font-weight: 600;
+      }
+
+      .sidebar-meta {
+        padding-top: 1.25rem;
+        border-top: 1px solid rgba(250, 248, 243, 0.14);
+        font-size: 0.82rem;
+        line-height: 1.55;
+        color: rgba(250, 248, 243, 0.68);
+      }
+
+      .sidebar-meta a {
+        color: #DCE5D8;
+        text-decoration: none;
+      }
+
+      .sidebar-meta a:hover {
         text-decoration: underline;
       }
 
       .sidebar-footer {
-        margin-top: 2rem;
-        font-size: 0.8rem;
-        color: rgba(255, 255, 255, 0.7);
+        margin-top: 1.5rem;
+        font-size: 0.76rem;
+        color: rgba(250, 248, 243, 0.52);
       }
 
-      /* Main Content Area */
+      /* Asymmetric Editorial Canvas */
       .content {
-        margin-left: 18rem;
-        max-width: 46rem;
-        padding: 3rem 2.5rem;
+        margin-left: 17.5rem;
+        padding: 3.25rem 3.5rem 4rem 3.5rem;
+        max-width: 52rem;
       }
 
-      h1, h2, h3 {
-        font-family: 'Charis SIL', Georgia, serif;
-        color: #202020;
-        line-height: 1.25;
+      .page-kicker {
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent-olive);
+        margin-bottom: 0.9rem;
       }
 
-      .hero-header h1 {
-        margin: 0 0 0.25rem 0;
+      h1, h2, h3, h4 {
+        font-family: 'Newsreader', 'Charis SIL', Georgia, serif;
+        font-weight: 500;
+        color: var(--ink-navy);
+        line-height: 1.24;
+      }
+
+      h1 {
         font-size: 2.25rem;
+        letter-spacing: -0.015em;
+        margin: 0 0 1.25rem 0;
       }
 
-      .ipa-inline {
-        display: block;
-        margin-bottom: 1.5rem;
-        font-family: 'Charis SIL', Georgia, serif;
+      h2 {
+        font-size: 1.5rem;
+        margin: 2.25rem 0 0.85rem 0;
+        padding-bottom: 0.35rem;
+        border-bottom: 1px solid var(--rule-hairline);
+      }
+
+      h3 {
         font-size: 1.2rem;
-        color: #555555;
+        margin: 1.5rem 0 0.45rem 0;
       }
 
-      /* Home Bio Photo Header */
-      .bio-intro {
-        display: flex;
-        align-items: center;
-        gap: 1.5rem;
-        margin-bottom: 1.5rem;
+      p {
+        margin: 0 0 1.05rem 0;
+        max-width: 66ch;
       }
 
-      .bio-photo {
-        width: 132px;
-        height: 132px;
-        object-fit: cover;
-        border-radius: 50%;
-        border: 2px solid #268bd2;
-        flex-shrink: 0;
+      ul, ol {
+        margin: 0.4rem 0 1.25rem 0;
+        padding-left: 1.35rem;
+        max-width: 66ch;
       }
 
-      .bio-heading h1 {
-        margin: 0 0 0.25rem 0;
-        font-size: 2.25rem;
+      li {
+        margin-bottom: 0.45rem;
       }
 
       a {
-        color: #268bd2;
+        color: var(--ink-navy);
+        text-decoration: underline;
+        text-decoration-color: rgba(85, 107, 78, 0.55);
+        text-underline-offset: 0.2em;
       }
 
-      hr {
+      a:hover,
+      a:focus {
+        color: var(--accent-olive);
+        text-decoration-color: var(--accent-olive);
+      }
+
+      .ipa,
+      [lang="ipa"] {
+        font-family: 'Charis SIL', Georgia, serif;
+      }
+
+      .placeholder-note {
+        font-family: 'Source Sans 3', sans-serif;
+        font-size: 0.88rem;
+        color: var(--ink-muted);
+        background-color: var(--bg-surface);
+        padding: 0.1rem 0.4rem;
+        border-radius: 2px;
+      }
+
+      /* Mockup A: Asymmetric Editorial Bio Header */
+      .editorial-header {
+        display: grid;
+        grid-template-columns: 8.5rem 1fr;
+        gap: 1.75rem;
+        align-items: start;
+        margin-bottom: 1.85rem;
+      }
+
+      .editorial-plate {
+        width: 8.5rem;
+        height: 10.25rem;
+        border: 1px solid var(--rule-hairline);
+        background-color: var(--bg-surface);
+        overflow: hidden;
+      }
+
+      .editorial-plate img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .editorial-title-block h1 {
+        margin: 0 0 0.25rem 0;
+        font-size: 2.35rem;
+      }
+
+      .editorial-ipa {
+        font-family: 'Charis SIL', Georgia, serif;
+        font-size: 1.15rem;
+        color: var(--accent-olive);
+        margin-bottom: 0.65rem;
+      }
+
+      .editorial-role {
+        font-size: 0.98rem;
+        line-height: 1.5;
+        color: var(--ink-muted);
+        margin: 0;
+      }
+
+      .editorial-rule {
         border: 0;
-        border-top: 1px solid #e5e5e5;
+        border-top: 1px solid var(--rule-hairline);
         margin: 2rem 0;
       }
 
-      /* Works & PDF Badges */
-      .work-item {
-        border-bottom: 1px solid #eaeaea;
-        padding: 1.25rem 0;
+      .two-col-meta {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.75rem 2.5rem;
       }
 
-      .work-item:last-child {
+      .meta-label {
+        font-size: 0.74rem;
+        font-weight: 600;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+        color: var(--accent-olive);
+        margin-bottom: 0.45rem;
+      }
+
+      .work-entry {
+        padding: 1.15rem 0;
+        border-bottom: 1px solid var(--rule-hairline);
+      }
+
+      .work-entry:last-child {
         border-bottom: none;
       }
 
-      .work-header {
-        font-size: 0.8rem;
-        text-transform: uppercase;
-        letter-spacing: 0.05em;
-        color: #6a737d;
-        margin-bottom: 0.3rem;
-      }
-
-      .work-year {
-        font-weight: 600;
-        color: #268bd2;
-        margin-right: 0.6rem;
-      }
-
-      .work-title {
-        margin: 0.2rem 0;
-        font-size: 1.15rem;
-      }
-
-      .work-venue {
-        margin: 0.2rem 0 0.6rem 0;
-        font-size: 0.95rem;
-        color: #444444;
-      }
-
-      .work-abstract {
-        font-size: 0.92rem;
-        color: #505050;
-        margin-bottom: 0.85rem;
-      }
-
-      .pdf-badge {
-        display: inline-block;
-        padding: 0.28rem 0.7rem;
-        margin-right: 0.5rem;
-        margin-bottom: 0.4rem;
+      .work-meta-line {
         font-size: 0.82rem;
+        color: var(--accent-olive);
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        margin-bottom: 0.25rem;
+      }
+
+      .work-entry-title {
+        font-family: 'Newsreader', 'Charis SIL', Georgia, serif;
+        font-size: 1.22rem;
         font-weight: 500;
-        color: #268bd2;
-        border: 1px solid #268bd2;
-        border-radius: 4px;
-        text-decoration: none;
+        color: var(--ink-navy);
+        margin: 0 0 0.25rem 0;
       }
 
-      .pdf-badge:hover {
-        background-color: #268bd2;
-        color: #ffffff;
-        text-decoration: none;
+      .work-entry-venue {
+        font-size: 0.95rem;
+        color: var(--ink-muted);
+        margin: 0 0 0.55rem 0;
       }
 
-      /* Mobile / Narrow Screens */
-      @media (max-width: 768px) {
+      .resource-link {
+        display: inline-block;
+        margin-right: 0.9rem;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+
+      .beyond-band {
+        padding-left: 1rem;
+        border-left: 2px solid rgba(85, 107, 78, 0.38);
+        margin-bottom: 1.5rem;
+      }
+
+      @media (max-width: 860px) {
         .sidebar {
           position: static;
           width: 100%;
-          padding: 1.5rem 1.25rem;
-        }
-
-        .sidebar-footer {
-          margin-top: 1.5rem;
+          border-right: none;
+          border-bottom: 1px solid var(--rule-hairline);
+          padding: 1.6rem 1.4rem;
         }
 
         .content {
           margin-left: 0;
-          padding: 1.75rem 1.25rem;
+          max-width: 100%;
+          padding: 2rem 1.4rem 3rem 1.4rem;
+        }
+
+        .two-col-meta {
+          grid-template-columns: 1fr;
+          gap: 1.25rem;
         }
       }
 
-      @media (max-width: 600px) {
-        .bio-intro {
-          flex-direction: column;
-          align-items: center;
-          text-align: center;
+      @media (max-width: 560px) {
+        .editorial-header {
+          grid-template-columns: 1fr;
+          gap: 1.15rem;
+        }
+
+        .editorial-plate {
+          width: 7.5rem;
+          height: 9rem;
         }
       }
     </style>
   </head>
 
   <body>
-    <div class="sidebar">
-      <div class="sidebar-about">
-        <h1><a href="/akankshyamishra.github.io/">Akankshya Mishra</a></h1>
-        <p class="ipa-transcription">/ɑːˈkɑːŋk.ʃjɑː ˈmɪʃ.rɑː/</p>
-        <p class="lead">
-          Doctoral Candidate in Linguistics<br>
-          IIT Delhi
-        </p>
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-brand">
+        <h1><a href="{{ site.baseurl }}/">{{ site.author.name }}</a></h1>
+        <p class="sidebar-ipa">{{ site.ipa }}</p>
+        <p class="sidebar-descriptor">{{ site.tagline }}</p>
+        <p class="sidebar-affiliation">{{ site.author.department }}, {{ site.author.institution }}</p>
       </div>
 
       <nav class="sidebar-nav">
-        <a class="sidebar-nav-item" href="/akankshyamishra.github.io/">About &amp; Contact</a>
-        <a class="sidebar-nav-item" href="/akankshyamishra.github.io/research/">Research Interests</a>
-        <a class="sidebar-nav-item" href="/akankshyamishra.github.io/works/">Works &amp; Abstracts</a>
-        <a class="sidebar-nav-item" href="/akankshyamishra.github.io/teaching/">Teaching</a>
-        <a class="sidebar-nav-item" href="/akankshyamishra.github.io/cv/">Curriculum Vitae</a>
+        {% assign base = site.baseurl %}
+        {% for item in site.navigation %}
+          {% assign full_url = base | append: item.url %}
+          {% assign is_current = false %}
+          {% if page.url == item.url %}
+            {% assign is_current = true %}
+          {% endif %}
+          <a class="sidebar-nav-item{% if is_current %} is-active{% endif %}" href="{{ full_url }}">
+            <span class="sidebar-nav-index">0{{ forloop.index }}</span>
+            <span>{{ item.title }}</span>
+          </a>
+        {% endfor %}
       </nav>
 
-      <div class="sidebar-footer">
-        <p>&copy; 2026 Akankshya Mishra</p>
+      <div class="sidebar-meta">
+        <div><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></div>
+        <div><a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub · {{ site.author.github }}</a></div>
       </div>
-    </div>
 
-    <div class="content">
+      <div class="sidebar-footer">
+        &copy; 2026 {{ site.author.name }} · Primes: 2, 3, 5, 7, 11
+      </div>
+    </aside>
+
+    <main class="content" id="main">
       {{ content }}
-    </div>
+    </main>
   </body>
 </html>
