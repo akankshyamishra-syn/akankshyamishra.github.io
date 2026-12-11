@@ -53,11 +53,11 @@ Below is a selection of my conference presentations, forthcoming proceedings, an
   <div class="work-item">
     <div class="work-header">
       <span class="work-year">2026</span>
-      <span class="work-type">Workshop Talk &amp; Invited Special Issue</span>
+      <span class="work-type">VACEL Proceedings &amp; Invited Special Issue</span>
     </div>
-    <h3 class="work-title">Structural Complexity in Heritage Odia Adjectives: Impact of Age of Exposure to Telugu</h3>
-    <p class="work-venue"><em>Variation and Change in Endangered Languages (VACEL)</em>, University of Hamburg · Invited manuscript for <em>International Journal of Bilingualism</em></p>
-    <p class="work-abstract">Examines how age of exposure to Telugu shapes structural complexity in adjectival modification among Heritage Telangana Odia speakers.</p>
+    <h3 class="work-title">Upward Featural Reanalysis in Telangana Odia: Definiteness under Asymmetric Bilingualism</h3>
+    <p class="work-venue"><em>Variation and Change in Endangered Languages (VACEL)</em>, University of Hamburg · Proceedings contribution &amp; invited manuscript for <em>International Journal of Bilingualism</em></p>
+    <p class="work-abstract">Investigates contact-induced changes in the expression of definiteness across singular and plural nominal domains in Telangana Odia under asymmetric bilingualism with Telangana Telugu, proposing upward featural reanalysis of [+Def] and incipient demonstrative grammaticalization (earlier presentation submission: <em>Structural Complexity in Heritage Odia Adjectives: Impact of Age of Exposure to Telugu</em>).</p>
     <div class="work-links">
       <a class="pdf-badge" href="/assets/pdfs/vacel-2026-abstract.pdf" target="_blank">Abstract (PDF)</a>
     </div>
@@ -81,7 +81,7 @@ Below is a selection of my conference presentations, forthcoming proceedings, an
       <span class="work-type">Invited Book Chapter</span>
     </div>
     <h3 class="work-title">Nominal Definiteness in Contact: Insights from Telangana Odia</h3>
-    <p class="work-venue">In <em>Non-Standard Grammars</em> (edited volume, ed. Kleanthes K. Grohmann)</p>
+    <p class="work-venue">Edited volume (ed. Kleanthes K. Grohmann)</p>
     <p class="work-abstract">Situates Telangana Odia within a typology of contact-induced DP reanalysis and demonstrative-to-determiner grammaticalization cycles.</p>
   </div>
 
